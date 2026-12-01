@@ -1,13 +1,13 @@
 {
-  "schema": 1,
+  "schema": 2,
   "languages": [
     {
       "code": "nl-BE",
       "name": "Nederlands (België)",
       "name_fr": "Néerlandais de Belgique",
-      "version": "e2ab69b1157b5f4f",
-      "islands": 15,
-      "sentences": 266
+      "version": "a4cf1a392e0bf9c3",
+      "islands": 16,
+      "sentences": 163
     }
   ]
 }
