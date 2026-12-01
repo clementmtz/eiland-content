@@ -17,7 +17,7 @@ const LANG_DIR = path.join(ROOT, "languages");
 const OUTPUT_FORMAT = "audio-24khz-48kbitrate-mono-mp3";
 const KBPS = 48;
 const SSML_VERSION = 1; // incrémenter si le gabarit SSML change → tout est régénéré
-const SCHEMA = 1;
+const SCHEMA = 2;
 const CONCURRENCY = 4;
 // Palier gratuit Azure (F0) : 20 synthèses par minute. Monter AZURE_TTS_RPM en palier payant (S0).
 const RPM = Math.max(1, Number(process.env.AZURE_TTS_RPM) || 18);
@@ -37,8 +37,19 @@ const DRY = flag("--dry-run");
 const ONLY = opt("--lang");
 
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const ISLAND_KEYS = new Set(["id", "emoji", "title_fr", "order", "sentences"]);
-const SENTENCE_KEYS = new Set(["id", "nl", "fr", "note"]);
+const ISLAND_KEYS = new Set(["id", "emoji", "title_fr", "level", "order", "goal_fr", "sentences"]);
+const SENTENCE_KEYS = new Set(["id", "nl", "fr", "note", "words", "chunks"]);
+const WORD_KEYS = new Set(["w", "l", "fr"]);
+const CHUNK_KEYS = new Set(["from", "to", "fr"]);
+const LEVELS = new Set(["A0", "A1", "A2", "B1"]);
+const LEX_KEYS = new Set(["fr", "pos", "cefr", "freq", "g"]);
+const POS = new Set(["nom", "verbe", "adj", "adv", "pron", "prép", "conj", "art", "num", "interj", "expr"]);
+const CEFR = new Set(["A1", "A2", "B1", "B2"]);
+// Découpage d'une phrase en mots : sur les espaces ; la ponctuation de début/fin est retirée,
+// l'apostrophe est gardée (’t, collega's).
+const tokens = (nl) => nl.trim().split(/\s+/);
+const bare = (t) => t.replace(/^[^\p{L}\p{N}’']+|[^\p{L}\p{N}’']+$/gu, "");
+const isText = (v) => typeof v === "string" && v.trim() !== "";
 
 const sha = (s) => crypto.createHash("sha256").update(s).digest("hex");
 const readJSON = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
@@ -57,6 +68,26 @@ function validateLanguage(code, dir) {
   for (const k of ["code", "name", "voice"]) if (typeof lang[k] !== "string" || !lang[k].trim()) err("language.json", `champ « ${k} » manquant`);
   if (lang.code && lang.code !== code) err("language.json", `code « ${lang.code} » différent du dossier « ${code} »`);
   lang.rate = lang.rate || "0%";
+
+  let lexicon = {};
+  const lexPath = path.join(dir, "lexicon.json");
+  if (!fs.existsSync(lexPath)) err("lexicon.json", "fichier manquant");
+  else {
+    try { lexicon = readJSON(lexPath); } catch (e) { err("lexicon.json", `JSON invalide (${e.message})`); }
+    if (typeof lexicon !== "object" || Array.isArray(lexicon) || !lexicon) { err("lexicon.json", "doit être un objet"); lexicon = {}; }
+    for (const [lemma, e] of Object.entries(lexicon)) {
+      const w = `lexicon.json « ${lemma} »`;
+      if (lemma !== lemma.toLowerCase() || !lemma.trim()) err(w, "le lemme doit être en minuscules");
+      if (typeof e !== "object" || !e || Array.isArray(e)) { err(w, "doit être un objet"); continue; }
+      for (const k of Object.keys(e)) if (!LEX_KEYS.has(k)) err(w, `champ inconnu « ${k} »`);
+      if (!isText(e.fr)) err(w, "champ « fr » manquant");
+      if (!POS.has(e.pos)) err(w, `pos invalide « ${e.pos} »`);
+      if (!CEFR.has(e.cefr)) err(w, `cefr invalide « ${e.cefr} »`);
+      if (!Number.isInteger(e.freq) || e.freq < 1 || e.freq > 5) err(w, "freq doit être un entier de 1 à 5");
+      if (e.g != null && (e.pos !== "nom" || !["de", "het"].includes(e.g))) err(w, "« g » vaut de ou het, et seulement pour un nom");
+    }
+  }
+  const usedLemmas = new Set();
 
   const islDir = path.join(dir, "islands");
   const files = fs.existsSync(islDir) ? fs.readdirSync(islDir).filter((f) => f.endsWith(".json")).sort() : [];
@@ -77,6 +108,8 @@ function validateLanguage(code, dir) {
     if (typeof isl.emoji !== "string" || !isl.emoji.trim()) err(where, "champ « emoji » manquant");
     if (typeof isl.title_fr !== "string" || !isl.title_fr.trim()) err(where, "champ « title_fr » manquant");
     if (typeof isl.order !== "number" || !Number.isFinite(isl.order)) err(where, "champ « order » doit être un nombre");
+    if (!LEVELS.has(isl.level)) err(where, `champ « level » invalide « ${isl.level} » (A0, A1, A2, B1)`);
+    if (!isText(isl.goal_fr)) err(where, "champ « goal_fr » manquant");
     if (!Array.isArray(isl.sentences) || isl.sentences.length < 2) { err(where, "il faut au moins 2 phrases"); continue; }
     isl.sentences.forEach((s, i) => {
       const w = `${where} phrase ${i + 1}`;
@@ -87,10 +120,38 @@ function validateLanguage(code, dir) {
       else sentenceIds.set(s.id, f);
       for (const k of ["nl", "fr"]) if (typeof s[k] !== "string" || !s[k].trim()) err(w, `champ « ${k} » manquant`);
       if (s.note != null && (typeof s.note !== "string" || !s.note.trim())) err(w, "« note » doit être un texte non vide");
+      if (typeof s.nl !== "string") return;
+      const toks = tokens(s.nl);
+      if (!Array.isArray(s.words)) { err(w, "champ « words » manquant"); return; }
+      if (s.words.length !== toks.length) err(w, `${s.words.length} « words » pour ${toks.length} mots dans « ${s.nl} »`);
+      s.words.forEach((x, k) => {
+        const ww = `${w} mot ${k + 1}`;
+        if (typeof x !== "object" || !x) { err(ww, "doit être un objet"); return; }
+        for (const key of Object.keys(x)) if (!WORD_KEYS.has(key)) err(ww, `champ inconnu « ${key} »`);
+        for (const key of ["w", "l", "fr"]) if (!isText(x[key])) err(ww, `champ « ${key} » manquant`);
+        if (k < toks.length && typeof x.w === "string" && x.w.toLowerCase() !== bare(toks[k]).toLowerCase()) err(ww, `« ${x.w} » ne correspond pas à « ${bare(toks[k])} »`);
+        if (typeof x.l === "string") {
+          usedLemmas.add(x.l);
+          if (x.l !== x.l.toLowerCase()) err(ww, `lemme « ${x.l} » pas en minuscules`);
+          else if (!Object.hasOwn(lexicon, x.l)) err(ww, `lemme « ${x.l} » absent du lexique`);
+        }
+      });
+      if (s.chunks != null) {
+        if (!Array.isArray(s.chunks)) { err(w, "« chunks » doit être une liste"); return; }
+        s.chunks.forEach((c, k) => {
+          const cw = `${w} chunk ${k + 1}`;
+          if (typeof c !== "object" || !c) { err(cw, "doit être un objet"); return; }
+          for (const key of Object.keys(c)) if (!CHUNK_KEYS.has(key)) err(cw, `champ inconnu « ${key} »`);
+          if (!Number.isInteger(c.from) || !Number.isInteger(c.to) || c.from < 0 || c.to > toks.length || c.to - c.from < 2) err(cw, `bornes invalides (${c.from}, ${c.to}) : au moins 2 mots, dans les ${toks.length} mots`);
+          if (!isText(c.fr)) err(cw, "champ « fr » manquant");
+        });
+      }
     });
     islands.push(isl);
   }
-  return { errors, lang, islands };
+  const unused = Object.keys(lexicon).filter((l) => !usedLemmas.has(l));
+  if (unused.length) console.warn(`${code} : ${unused.length} lemme(s) du lexique inutilisé(s) : ${unused.join(", ")}`);
+  return { errors, lang, islands, lexicon };
 }
 
 /// Les pistes audio d'une langue : la phrase apprise, et sa traduction si `voice_fr` est défini.
@@ -142,7 +203,7 @@ async function pool(items, n, fn) {
 
 async function buildLanguage(code) {
   const dir = path.join(LANG_DIR, code);
-  const { errors, lang, islands } = validateLanguage(code, dir);
+  const { errors, lang, islands, lexicon } = validateLanguage(code, dir);
   if (errors.length) return { code, errors };
   const n = islands.reduce((a, x) => a + x.sentences.length, 0);
   console.log(`${code} : ${islands.length} îlots, ${n} phrases valides`);
@@ -187,10 +248,12 @@ async function buildLanguage(code) {
     .slice()
     .sort((a, b) => a.order - b.order || a.id.localeCompare(b.id))
     .map((isl) => ({
-      id: isl.id, emoji: isl.emoji, title_fr: isl.title_fr, order: isl.order,
+      id: isl.id, emoji: isl.emoji, title_fr: isl.title_fr, level: isl.level, goal_fr: isl.goal_fr.trim(), order: isl.order,
       sentences: isl.sentences.map((s) => {
         const o = { id: s.id, nl: s.nl.trim(), fr: s.fr.trim() };
         if (s.note) o.note = s.note.trim();
+        o.words = s.words.map((x) => ({ w: x.w, l: x.l, fr: x.fr.trim() }));
+        if (s.chunks?.length) o.chunks = s.chunks.map((c) => ({ from: c.from, to: c.to, fr: c.fr.trim() }));
         for (const tr of trs) {
           const w = wanted.get(`${s.id}|${tr.key}`);
           const size = fs.statSync(path.join(audioDir, w.file)).size;
@@ -203,9 +266,10 @@ async function buildLanguage(code) {
         return o;
       }),
     }));
-  const body = { schema: SCHEMA, language: { code: lang.code, name: lang.name, name_fr: lang.name_fr || lang.name, voice: lang.voice, ...(lang.voice_fr ? { voice_fr: lang.voice_fr } : {}) }, islands: manifestIslands };
+  const manifestLexicon = Object.fromEntries(Object.keys(lexicon).sort().map((l) => [l, lexicon[l]]));
+  const body = { schema: SCHEMA, language: { code: lang.code, name: lang.name, name_fr: lang.name_fr || lang.name, voice: lang.voice, ...(lang.voice_fr ? { voice_fr: lang.voice_fr } : {}) }, lexicon: manifestLexicon, islands: manifestIslands };
   const version = sha(JSON.stringify(body)).slice(0, 16);
-  const out = JSON.stringify({ schema: SCHEMA, version, language: body.language, islands: manifestIslands }, null, 2) + "\n";
+  const out = JSON.stringify({ schema: SCHEMA, version, language: body.language, lexicon: manifestLexicon, islands: manifestIslands }, null, 2) + "\n";
   const changed = writeIfChanged(path.join(dir, "manifest.json"), out);
   console.log(`${code} : manifest ${changed ? "mis à jour" : "inchangé"} (version ${version})`);
   return { code, errors: [], entry: { code: lang.code, name: lang.name, name_fr: lang.name_fr || lang.name, version, islands: manifestIslands.length, sentences: n } };

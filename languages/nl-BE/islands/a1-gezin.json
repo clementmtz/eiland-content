@@ -1,0 +1,147 @@
+{
+  "id": "a1-gezin",
+  "emoji": "👨‍👩‍👧",
+  "title_fr": "Ma famille",
+  "level": "A1",
+  "order": 100,
+  "goal_fr": "Parler de ta famille et demander des nouvelles.",
+  "sentences": [
+    {
+      "id": "gezin-001",
+      "nl": "Heb je kinderen?",
+      "fr": "Tu as des enfants ?",
+      "words": [
+        {"w":"Heb","l":"hebben","fr":"as"},
+        {"w":"je","l":"jij","fr":"tu"},
+        {"w":"kinderen","l":"kind","fr":"enfants"}
+      ]
+    },
+    {
+      "id": "gezin-002",
+      "nl": "Nee, ik heb geen kinderen.",
+      "fr": "Non, je n'ai pas d'enfants.",
+      "words": [
+        {"w":"Nee","l":"nee","fr":"non"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"geen","l":"geen","fr":"pas de"},
+        {"w":"kinderen","l":"kind","fr":"enfants"}
+      ]
+    },
+    {
+      "id": "gezin-003",
+      "nl": "Ik heb een broer en een zus.",
+      "fr": "J'ai un frère et une sœur.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"een","l":"een","fr":"un"},
+        {"w":"broer","l":"broer","fr":"frère"},
+        {"w":"en","l":"en","fr":"et"},
+        {"w":"een","l":"een","fr":"une"},
+        {"w":"zus","l":"zus","fr":"sœur"}
+      ]
+    },
+    {
+      "id": "gezin-004",
+      "nl": "Mijn ouders wonen in Frankrijk.",
+      "fr": "Mes parents habitent en France.",
+      "words": [
+        {"w":"Mijn","l":"mijn","fr":"mes"},
+        {"w":"ouders","l":"ouder","fr":"parents"},
+        {"w":"wonen","l":"wonen","fr":"habitent"},
+        {"w":"in","l":"in","fr":"en"},
+        {"w":"Frankrijk","l":"frankrijk","fr":"France"}
+      ]
+    },
+    {
+      "id": "gezin-005",
+      "nl": "Ik woon samen met mijn partner.",
+      "fr": "Je vis avec mon (ma) partenaire.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"woon","l":"wonen","fr":"habite"},
+        {"w":"samen","l":"samen","fr":"ensemble"},
+        {"w":"met","l":"met","fr":"avec"},
+        {"w":"mijn","l":"mijn","fr":"mon"},
+        {"w":"partner","l":"partner","fr":"partenaire"}
+      ],
+      "chunks": [
+        {"from":1,"to":4,"fr":"vis avec"}
+      ]
+    },
+    {
+      "id": "gezin-006",
+      "nl": "Hoe oud is je dochter?",
+      "fr": "Quel âge a ta fille ?",
+      "words": [
+        {"w":"Hoe","l":"hoe","fr":"comment"},
+        {"w":"oud","l":"oud","fr":"âgé"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"je","l":"jouw","fr":"ta"},
+        {"w":"dochter","l":"dochter","fr":"fille"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"quel âge"}
+      ]
+    },
+    {
+      "id": "gezin-007",
+      "nl": "Ze is vijf jaar.",
+      "fr": "Elle a cinq ans.",
+      "words": [
+        {"w":"Ze","l":"zij","fr":"elle"},
+        {"w":"is","l":"zijn","fr":"a (est)"},
+        {"w":"vijf","l":"vijf","fr":"cinq"},
+        {"w":"jaar","l":"jaar","fr":"ans"}
+      ]
+    },
+    {
+      "id": "gezin-008",
+      "nl": "Hoe gaat het met je ouders?",
+      "fr": "Comment vont tes parents ?",
+      "words": [
+        {"w":"Hoe","l":"hoe","fr":"comment"},
+        {"w":"gaat","l":"gaan","fr":"va"},
+        {"w":"het","l":"het","fr":"ça"},
+        {"w":"met","l":"met","fr":"avec"},
+        {"w":"je","l":"jouw","fr":"tes"},
+        {"w":"ouders","l":"ouder","fr":"parents"}
+      ],
+      "chunks": [
+        {"from":0,"to":4,"fr":"comment va / vont…"}
+      ]
+    },
+    {
+      "id": "gezin-009",
+      "nl": "Ik bel mijn moeder elke zondag.",
+      "fr": "J'appelle ma mère tous les dimanches.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"bel","l":"bellen","fr":"appelle"},
+        {"w":"mijn","l":"mijn","fr":"ma"},
+        {"w":"moeder","l":"moeder","fr":"mère"},
+        {"w":"elke","l":"elk","fr":"chaque"},
+        {"w":"zondag","l":"zondag","fr":"dimanche"}
+      ],
+      "chunks": [
+        {"from":4,"to":6,"fr":"tous les dimanches"}
+      ]
+    },
+    {
+      "id": "gezin-010",
+      "nl": "Doe de groetjes thuis!",
+      "fr": "Le bonjour à la maison !",
+      "note": "Formule très courante pour finir une conversation.",
+      "words": [
+        {"w":"Doe","l":"doen","fr":"fais"},
+        {"w":"de","l":"de","fr":"les"},
+        {"w":"groetjes","l":"groet","fr":"salutations"},
+        {"w":"thuis","l":"thuis","fr":"à la maison"}
+      ],
+      "chunks": [
+        {"from":0,"to":3,"fr":"passe le bonjour"}
+      ]
+    }
+  ]
+}

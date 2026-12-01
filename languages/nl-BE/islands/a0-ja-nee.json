@@ -1,0 +1,126 @@
+{
+  "id": "a0-ja-nee",
+  "emoji": "✅",
+  "title_fr": "Oui, non, peut-être",
+  "level": "A0",
+  "order": 40,
+  "goal_fr": "Répondre simplement et réagir dans une conversation.",
+  "sentences": [
+    {
+      "id": "janee-001",
+      "nl": "Ja, graag!",
+      "fr": "Oui, volontiers !",
+      "words": [
+        {"w":"Ja","l":"ja","fr":"oui"},
+        {"w":"graag","l":"graag","fr":"volontiers"}
+      ]
+    },
+    {
+      "id": "janee-002",
+      "nl": "Nee, dank u.",
+      "fr": "Non merci.",
+      "words": [
+        {"w":"Nee","l":"nee","fr":"non"},
+        {"w":"dank","l":"dank","fr":"merci"},
+        {"w":"u","l":"u","fr":"vous"}
+      ],
+      "chunks": [
+        {"from":1,"to":3,"fr":"merci"}
+      ]
+    },
+    {
+      "id": "janee-003",
+      "nl": "Misschien.",
+      "fr": "Peut-être.",
+      "note": "« sch » se dit « s » + le « g » de gorge : « mis-skhien ».",
+      "words": [
+        {"w":"Misschien","l":"misschien","fr":"peut-être"}
+      ]
+    },
+    {
+      "id": "janee-004",
+      "nl": "Oké, dat is goed.",
+      "fr": "D'accord, c'est bon.",
+      "words": [
+        {"w":"Oké","l":"oké","fr":"d'accord"},
+        {"w":"dat","l":"dat","fr":"ça"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"goed","l":"goed","fr":"bon"}
+      ],
+      "chunks": [
+        {"from":1,"to":4,"fr":"c'est bon"}
+      ]
+    },
+    {
+      "id": "janee-005",
+      "nl": "Natuurlijk!",
+      "fr": "Bien sûr !",
+      "note": "« uu » se dit comme le « u » français.",
+      "words": [
+        {"w":"Natuurlijk","l":"natuurlijk","fr":"bien sûr"}
+      ]
+    },
+    {
+      "id": "janee-006",
+      "nl": "Ik weet het niet.",
+      "fr": "Je ne sais pas.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"weet","l":"weten","fr":"sais"},
+        {"w":"het","l":"het","fr":"le"},
+        {"w":"niet","l":"niet","fr":"pas"}
+      ]
+    },
+    {
+      "id": "janee-007",
+      "nl": "Ja, ik heb goesting!",
+      "fr": "Oui, ça me dit !",
+      "note": "« Goesting » (du français « goût ») = envie, typiquement flamand.",
+      "words": [
+        {"w":"Ja","l":"ja","fr":"oui"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"goesting","l":"goesting","fr":"envie"}
+      ],
+      "chunks": [
+        {"from":1,"to":4,"fr":"j'ai envie"}
+      ]
+    },
+    {
+      "id": "janee-008",
+      "nl": "Nee, ik heb geen tijd.",
+      "fr": "Non, je n'ai pas le temps.",
+      "words": [
+        {"w":"Nee","l":"nee","fr":"non"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"geen","l":"geen","fr":"pas de"},
+        {"w":"tijd","l":"tijd","fr":"temps"}
+      ]
+    },
+    {
+      "id": "janee-009",
+      "nl": "Amai, echt?",
+      "fr": "Waouh, c'est vrai ?",
+      "note": "« Amai » exprime la surprise ; très flamand.",
+      "words": [
+        {"w":"Amai","l":"amai","fr":"waouh"},
+        {"w":"echt","l":"echt","fr":"vraiment"}
+      ]
+    },
+    {
+      "id": "janee-010",
+      "nl": "Allee, tot straks!",
+      "fr": "Allez, à tout à l'heure !",
+      "note": "« Allee » (de « allez ») s'entend partout en Flandre.",
+      "words": [
+        {"w":"Allee","l":"allee","fr":"allez"},
+        {"w":"tot","l":"tot","fr":"jusqu'à"},
+        {"w":"straks","l":"straks","fr":"tout à l'heure"}
+      ],
+      "chunks": [
+        {"from":1,"to":3,"fr":"à tout à l'heure"}
+      ]
+    }
+  ]
+}

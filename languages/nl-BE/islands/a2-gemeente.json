@@ -1,0 +1,150 @@
+{
+  "id": "a2-gemeente",
+  "emoji": "🏛️",
+  "title_fr": "À la commune",
+  "level": "A2",
+  "order": 160,
+  "goal_fr": "Te débrouiller à la commune avec tes papiers.",
+  "sentences": [
+    {
+      "id": "gemeente-001",
+      "nl": "Ik wil me inschrijven bij de gemeente.",
+      "fr": "Je voudrais m'inscrire à la commune.",
+      "note": "« De gemeente » = la commune, où on fait ses papiers.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"wil","l":"willen","fr":"veux"},
+        {"w":"me","l":"mij","fr":"me"},
+        {"w":"inschrijven","l":"inschrijven","fr":"inscrire"},
+        {"w":"bij","l":"bij","fr":"à (auprès de)"},
+        {"w":"de","l":"de","fr":"la"},
+        {"w":"gemeente","l":"gemeente","fr":"commune"}
+      ]
+    },
+    {
+      "id": "gemeente-002",
+      "nl": "Moet ik een nummertje nemen?",
+      "fr": "Je dois prendre un ticket ?",
+      "note": "Le « nummertje », c'est le ticket pour attendre son tour.",
+      "words": [
+        {"w":"Moet","l":"moeten","fr":"dois"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"een","l":"een","fr":"un"},
+        {"w":"nummertje","l":"nummertje","fr":"ticket (numéro)"},
+        {"w":"nemen","l":"nemen","fr":"prendre"}
+      ]
+    },
+    {
+      "id": "gemeente-003",
+      "nl": "Welke documenten moet ik meebrengen?",
+      "fr": "Quels documents est-ce que je dois apporter ?",
+      "words": [
+        {"w":"Welke","l":"welk","fr":"quels"},
+        {"w":"documenten","l":"document","fr":"documents"},
+        {"w":"moet","l":"moeten","fr":"dois"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"meebrengen","l":"meebrengen","fr":"apporter"}
+      ]
+    },
+    {
+      "id": "gemeente-004",
+      "nl": "Hier is mijn identiteitskaart.",
+      "fr": "Voici ma carte d'identité.",
+      "words": [
+        {"w":"Hier","l":"hier","fr":"ici"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"mijn","l":"mijn","fr":"ma"},
+        {"w":"identiteitskaart","l":"identiteitskaart","fr":"carte d'identité"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"voici"}
+      ]
+    },
+    {
+      "id": "gemeente-005",
+      "nl": "Ik ben vorige maand verhuisd.",
+      "fr": "J'ai déménagé le mois dernier.",
+      "note": "« Verhuizen » prend « zijn » au passé : « ik ben verhuisd ».",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"ben","l":"zijn","fr":"suis"},
+        {"w":"vorige","l":"vorig","fr":"dernier"},
+        {"w":"maand","l":"maand","fr":"mois"},
+        {"w":"verhuisd","l":"verhuizen","fr":"déménagé"}
+      ]
+    },
+    {
+      "id": "gemeente-006",
+      "nl": "Ik heb het formulier al ingevuld.",
+      "fr": "J'ai déjà rempli le formulaire.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"het","l":"het","fr":"le"},
+        {"w":"formulier","l":"formulier","fr":"formulaire"},
+        {"w":"al","l":"al","fr":"déjà"},
+        {"w":"ingevuld","l":"invullen","fr":"rempli"}
+      ]
+    },
+    {
+      "id": "gemeente-007",
+      "nl": "Kunt u dat even spellen, alstublieft?",
+      "fr": "Vous pouvez épeler ça, s'il vous plaît ?",
+      "note": "« Even » adoucit la demande, comme « juste » en français.",
+      "words": [
+        {"w":"Kunt","l":"kunnen","fr":"pouvez"},
+        {"w":"u","l":"u","fr":"vous"},
+        {"w":"dat","l":"dat","fr":"ça"},
+        {"w":"even","l":"even","fr":"juste"},
+        {"w":"spellen","l":"spellen","fr":"épeler"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ]
+    },
+    {
+      "id": "gemeente-008",
+      "nl": "Hoe lang duurt het ongeveer?",
+      "fr": "Ça prend combien de temps, à peu près ?",
+      "words": [
+        {"w":"Hoe","l":"hoe","fr":"comment"},
+        {"w":"lang","l":"lang","fr":"longtemps"},
+        {"w":"duurt","l":"duren","fr":"dure"},
+        {"w":"het","l":"het","fr":"ça"},
+        {"w":"ongeveer","l":"ongeveer","fr":"à peu près"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"combien de temps"}
+      ]
+    },
+    {
+      "id": "gemeente-009",
+      "nl": "Ik heb een brief gekregen, maar ik versta hem niet.",
+      "fr": "J'ai reçu une lettre, mais je ne la comprends pas.",
+      "note": "« Brief » est masculin en néerlandais, donc on dit « hem ».",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"een","l":"een","fr":"une"},
+        {"w":"brief","l":"brief","fr":"lettre"},
+        {"w":"gekregen","l":"krijgen","fr":"reçu"},
+        {"w":"maar","l":"maar","fr":"mais"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"versta","l":"verstaan","fr":"comprends"},
+        {"w":"hem","l":"hij","fr":"la"},
+        {"w":"niet","l":"niet","fr":"pas"}
+      ]
+    },
+    {
+      "id": "gemeente-010",
+      "nl": "Kan ik dat ook online doen?",
+      "fr": "Je peux aussi faire ça en ligne ?",
+      "words": [
+        {"w":"Kan","l":"kunnen","fr":"peux"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"dat","l":"dat","fr":"ça"},
+        {"w":"ook","l":"ook","fr":"aussi"},
+        {"w":"online","l":"online","fr":"en ligne"},
+        {"w":"doen","l":"doen","fr":"faire"}
+      ]
+    }
+  ]
+}

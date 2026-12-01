@@ -1,0 +1,158 @@
+{
+  "id": "a2-afspraak",
+  "emoji": "📅",
+  "title_fr": "Prendre rendez-vous",
+  "level": "A2",
+  "order": 150,
+  "goal_fr": "Prendre, déplacer ou annuler un rendez-vous.",
+  "sentences": [
+    {
+      "id": "afspraak-001",
+      "nl": "Ik wil graag een afspraak maken.",
+      "fr": "Je voudrais prendre rendez-vous.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"wil","l":"willen","fr":"veux"},
+        {"w":"graag","l":"graag","fr":"volontiers"},
+        {"w":"een","l":"een","fr":"un"},
+        {"w":"afspraak","l":"afspraak","fr":"rendez-vous"},
+        {"w":"maken","l":"maken","fr":"faire"}
+      ],
+      "chunks": [
+        {"from":1,"to":3,"fr":"voudrais"},
+        {"from":3,"to":6,"fr":"prendre rendez-vous"}
+      ]
+    },
+    {
+      "id": "afspraak-002",
+      "nl": "Kan het ook volgende week?",
+      "fr": "C'est possible aussi la semaine prochaine ?",
+      "words": [
+        {"w":"Kan","l":"kunnen","fr":"peut"},
+        {"w":"het","l":"het","fr":"ça"},
+        {"w":"ook","l":"ook","fr":"aussi"},
+        {"w":"volgende","l":"volgend","fr":"prochaine"},
+        {"w":"week","l":"week","fr":"semaine"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"c'est possible"},
+        {"from":3,"to":5,"fr":"la semaine prochaine"}
+      ]
+    },
+    {
+      "id": "afspraak-003",
+      "nl": "Past dinsdag om tien uur voor u?",
+      "fr": "Mardi à dix heures, ça vous va ?",
+      "words": [
+        {"w":"Past","l":"passen","fr":"convient"},
+        {"w":"dinsdag","l":"dinsdag","fr":"mardi"},
+        {"w":"om","l":"om","fr":"à"},
+        {"w":"tien","l":"tien","fr":"dix"},
+        {"w":"uur","l":"uur","fr":"heures"},
+        {"w":"voor","l":"voor","fr":"pour"},
+        {"w":"u","l":"u","fr":"vous"}
+      ]
+    },
+    {
+      "id": "afspraak-004",
+      "nl": "Ja, dat past me goed.",
+      "fr": "Oui, ça me va bien.",
+      "words": [
+        {"w":"Ja","l":"ja","fr":"oui"},
+        {"w":"dat","l":"dat","fr":"ça"},
+        {"w":"past","l":"passen","fr":"convient"},
+        {"w":"me","l":"mij","fr":"me"},
+        {"w":"goed","l":"goed","fr":"bien"}
+      ]
+    },
+    {
+      "id": "afspraak-005",
+      "nl": "Donderdag kan ik helaas niet.",
+      "fr": "Jeudi, malheureusement, je ne peux pas.",
+      "words": [
+        {"w":"Donderdag","l":"donderdag","fr":"jeudi"},
+        {"w":"kan","l":"kunnen","fr":"peux"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"helaas","l":"helaas","fr":"malheureusement"},
+        {"w":"niet","l":"niet","fr":"pas"}
+      ]
+    },
+    {
+      "id": "afspraak-006",
+      "nl": "Kunnen we de afspraak verplaatsen?",
+      "fr": "On peut déplacer le rendez-vous ?",
+      "words": [
+        {"w":"Kunnen","l":"kunnen","fr":"peut"},
+        {"w":"we","l":"wij","fr":"on"},
+        {"w":"de","l":"de","fr":"le"},
+        {"w":"afspraak","l":"afspraak","fr":"rendez-vous"},
+        {"w":"verplaatsen","l":"verplaatsen","fr":"déplacer"}
+      ]
+    },
+    {
+      "id": "afspraak-007",
+      "nl": "Ik moet mijn afspraak annuleren, het spijt me.",
+      "fr": "Je dois annuler mon rendez-vous, je suis désolé.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"moet","l":"moeten","fr":"dois"},
+        {"w":"mijn","l":"mijn","fr":"mon"},
+        {"w":"afspraak","l":"afspraak","fr":"rendez-vous"},
+        {"w":"annuleren","l":"annuleren","fr":"annuler"},
+        {"w":"het","l":"het","fr":"ça"},
+        {"w":"spijt","l":"spijten","fr":"regretter"},
+        {"w":"me","l":"mij","fr":"me"}
+      ],
+      "chunks": [
+        {"from":5,"to":8,"fr":"je suis désolé"}
+      ]
+    },
+    {
+      "id": "afspraak-008",
+      "nl": "Ik heb een afspraak om twee uur.",
+      "fr": "J'ai rendez-vous à deux heures.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"een","l":"een","fr":"un"},
+        {"w":"afspraak","l":"afspraak","fr":"rendez-vous"},
+        {"w":"om","l":"om","fr":"à"},
+        {"w":"twee","l":"twee","fr":"deux"},
+        {"w":"uur","l":"uur","fr":"heures"}
+      ]
+    },
+    {
+      "id": "afspraak-009",
+      "nl": "Sorry, ik ben een beetje te laat.",
+      "fr": "Désolé, je suis un peu en retard.",
+      "words": [
+        {"w":"Sorry","l":"sorry","fr":"désolé"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"ben","l":"zijn","fr":"suis"},
+        {"w":"een","l":"een","fr":"un"},
+        {"w":"beetje","l":"beetje","fr":"peu"},
+        {"w":"te","l":"te","fr":"trop"},
+        {"w":"laat","l":"laat","fr":"tard"}
+      ],
+      "chunks": [
+        {"from":3,"to":5,"fr":"un peu"},
+        {"from":5,"to":7,"fr":"en retard"}
+      ]
+    },
+    {
+      "id": "afspraak-010",
+      "nl": "Mag ik uw naam, alstublieft?",
+      "fr": "Votre nom, s'il vous plaît ?",
+      "words": [
+        {"w":"Mag","l":"mogen","fr":"puis"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"uw","l":"uw","fr":"votre"},
+        {"w":"naam","l":"naam","fr":"nom"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"je peux avoir"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "a1-dokter",
+  "emoji": "🤒",
+  "title_fr": "La santé",
+  "level": "A1",
+  "order": 120,
+  "goal_fr": "Dire que tu es malade et où tu as mal.",
+  "sentences": [
+    {
+      "id": "dokter-001",
+      "nl": "Ik voel me niet goed.",
+      "fr": "Je ne me sens pas bien.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"voel","l":"voelen","fr":"sens"},
+        {"w":"me","l":"mij","fr":"me"},
+        {"w":"niet","l":"niet","fr":"pas"},
+        {"w":"goed","l":"goed","fr":"bien"}
+      ]
+    },
+    {
+      "id": "dokter-002",
+      "nl": "Ik ben vandaag ziek.",
+      "fr": "Je suis malade aujourd'hui.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"ben","l":"zijn","fr":"suis"},
+        {"w":"vandaag","l":"vandaag","fr":"aujourd'hui"},
+        {"w":"ziek","l":"ziek","fr":"malade"}
+      ]
+    },
+    {
+      "id": "dokter-003",
+      "nl": "Ik heb hoofdpijn.",
+      "fr": "J'ai mal à la tête.",
+      "note": "« hoofd » (tête) + « pijn » (douleur).",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"hoofdpijn","l":"hoofdpijn","fr":"mal de tête"}
+      ]
+    },
+    {
+      "id": "dokter-004",
+      "nl": "Ik heb keelpijn en ik hoest.",
+      "fr": "J'ai mal à la gorge et je tousse.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"keelpijn","l":"keelpijn","fr":"mal de gorge"},
+        {"w":"en","l":"en","fr":"et"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"hoest","l":"hoesten","fr":"tousse"}
+      ]
+    },
+    {
+      "id": "dokter-005",
+      "nl": "Ik blijf vandaag thuis.",
+      "fr": "Je reste à la maison aujourd'hui.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"blijf","l":"blijven","fr":"reste"},
+        {"w":"vandaag","l":"vandaag","fr":"aujourd'hui"},
+        {"w":"thuis","l":"thuis","fr":"à la maison"}
+      ]
+    },
+    {
+      "id": "dokter-006",
+      "nl": "Ik moet naar de dokter.",
+      "fr": "Je dois aller chez le médecin.",
+      "note": "Après « moet », pas besoin de « gaan » : « ik moet naar… ».",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"moet","l":"moeten","fr":"dois"},
+        {"w":"naar","l":"naar","fr":"chez"},
+        {"w":"de","l":"de","fr":"le"},
+        {"w":"dokter","l":"dokter","fr":"médecin"}
+      ]
+    },
+    {
+      "id": "dokter-007",
+      "nl": "Waar doet het pijn?",
+      "fr": "Où est-ce que vous avez mal ?",
+      "words": [
+        {"w":"Waar","l":"waar","fr":"où"},
+        {"w":"doet","l":"doen","fr":"fait"},
+        {"w":"het","l":"het","fr":"ça"},
+        {"w":"pijn","l":"pijn","fr":"mal"}
+      ],
+      "chunks": [
+        {"from":1,"to":4,"fr":"ça fait mal"}
+      ]
+    },
+    {
+      "id": "dokter-008",
+      "nl": "Hier, aan mijn rug.",
+      "fr": "Ici, au dos.",
+      "words": [
+        {"w":"Hier","l":"hier","fr":"ici"},
+        {"w":"aan","l":"aan","fr":"à"},
+        {"w":"mijn","l":"mijn","fr":"mon"},
+        {"w":"rug","l":"rug","fr":"dos"}
+      ]
+    },
+    {
+      "id": "dokter-009",
+      "nl": "Waar is de apotheek?",
+      "fr": "Où est la pharmacie ?",
+      "words": [
+        {"w":"Waar","l":"waar","fr":"où"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"de","l":"de","fr":"la"},
+        {"w":"apotheek","l":"apotheek","fr":"pharmacie"}
+      ]
+    },
+    {
+      "id": "dokter-010",
+      "nl": "Beterschap!",
+      "fr": "Bon rétablissement !",
+      "note": "Ce qu'on dit à un collègue malade.",
+      "words": [
+        {"w":"Beterschap","l":"beterschap","fr":"bon rétablissement"}
+      ]
+    }
+  ]
+}

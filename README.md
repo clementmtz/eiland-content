@@ -12,6 +12,7 @@ languages/
   nl-BE/
     language.json              ← réglages de la langue et de la voix
     islands/<id>.json          ← un fichier par îlot (c'est ce que tu modifies)
+    lexicon.json               ← le lexique : un article par lemme utilisé
     audio/<phraseId>-<hash>.mp3 ← généré, ne pas modifier à la main
     manifest.json              ← généré, ne pas modifier à la main
 scripts/build.mjs              ← validation, génération audio, manifest
@@ -24,21 +25,39 @@ scripts/build.mjs              ← validation, génération audio, manifest
 
    ```json
    {
-     "id": "sport",
-     "emoji": "⚽",
-     "title_fr": "Mon sport",
-     "order": 160,
+     "id": "a0-dag", "emoji": "👋", "title_fr": "Dire bonjour", "level": "A0", "order": 10,
+     "goal_fr": "Saluer, remercier et dire au revoir.",
      "sentences": [
-       { "id": "sport-001", "nl": "Ik speel voetbal.", "fr": "Je joue au foot." },
-       { "id": "sport-002", "nl": "Ik heb goesting om te lopen.", "fr": "J'ai envie de courir.", "note": "« goesting » = envie." }
+       {
+         "id": "dag-003", "nl": "Hoe gaat het?", "fr": "Comment ça va ?",
+         "note": "Facultative, une phrase courte.",
+         "words": [
+           { "w": "Hoe", "l": "hoe", "fr": "comment" },
+           { "w": "gaat", "l": "gaan", "fr": "va" },
+           { "w": "het", "l": "het", "fr": "ça" }
+         ],
+         "chunks": [{ "from": 0, "to": 3, "fr": "comment ça va ?" }]
+       }
      ]
    }
    ```
 
-   - `id` : minuscules, chiffres et tirets.
+   - `id` : minuscules, chiffres et tirets. Les ids de phrase sont uniques dans la langue.
+   - `level` : `A0`, `A1`, `A2` ou `B1`. `goal_fr` : ce que l'apprenant saura faire, en une phrase.
    - `order` : la position sur l'archipel (de 10 en 10, pour pouvoir en intercaler).
-   - Phrases : `id`, `nl` et `fr` sont obligatoires, `note` est facultative. Il en faut au moins 2.
-2. Pousse sur `main`. L'Action valide le fichier, génère seulement les audios nouveaux ou modifiés, met à jour le manifest et commite le résultat.
+   - Phrases : `id`, `nl`, `fr` et `words` sont obligatoires, `note` et `chunks` facultatifs. Il en faut au moins 2.
+   - `words` : un élément par mot de `nl` (découpé sur les espaces), dans l'ordre. `w` = le mot sans la ponctuation autour (l'apostrophe reste : `’t`, `collega's`), `l` = le lemme en minuscules (infinitif, singulier ; `’t` → `het`), qui doit exister dans le lexique, `fr` = le sens dans cette phrase.
+   - `chunks` : expressions figées d'au moins 2 mots, indices de mots `from` inclus, `to` exclu.
+
+   Le lexique `languages/nl-BE/lexicon.json` contient un article par lemme :
+
+   ```json
+   { "gaan": { "fr": "aller", "pos": "verbe", "cefr": "A1", "freq": 1 },
+     "afspraak": { "fr": "rendez-vous", "pos": "nom", "cefr": "A1", "freq": 2, "g": "de" } }
+   ```
+
+   `pos` : nom, verbe, adj, adv, pron, prép, conj, art, num, interj ou expr. `cefr` : A1 à B2. `freq` : fréquence à l'oral estimée, de 1 (250 mots les plus fréquents) à 5 (au-delà de 10 000). `g` (de/het) seulement pour les noms communs. Un lemme inutilisé donne un avertissement.
+2. Pousse sur `main`. L'Action valide les îlots et le lexique, génère seulement les audios nouveaux ou modifiés, met à jour le manifest et commite le résultat.
 3. L'app voit le changement au prochain lancement.
 
 **Ne change jamais l'`id` d'une phrase existante.** L'app range la progression (scores du rappel actif) par id. Pour corriger le texte d'une phrase, garde son id : l'audio est régénéré, et l'app remet le score de cette phrase à zéro. Pour ajouter une phrase au milieu d'un îlot, donne-lui un nouvel id (par exemple `cafe-021`) : c'est sa place dans la liste qui compte, pas son numéro.
@@ -83,6 +102,10 @@ La clé reste dans les secrets GitHub. Elle n'est jamais dans le dépôt ni dans
 - Audio : `https://cdn.jsdelivr.net/gh/clementmtz/eiland-content@main/languages/nl-BE/<audio>`
 
 Le hash dans le nom des mp3 garantit qu'un fichier ne change jamais : le cache de jsDelivr ne peut pas servir un audio périmé.
+
+## Manifest (schema 2)
+
+Clés racine : `schema`, `version`, `language`, `lexicon` (le lexique complet), `islands`. Chaque îlot : `id`, `emoji`, `title_fr`, `level`, `goal_fr`, `order`, `sentences`. Chaque phrase : `id`, `nl`, `fr`, `note` (si présente), `words`, `chunks` (si présents), puis `audio`, `hash`, `bytes`, `durationMs` (et les mêmes suffixées `_fr`). Le nom des audios ne dépend que du texte et de la voix.
 
 ## Format audio
 

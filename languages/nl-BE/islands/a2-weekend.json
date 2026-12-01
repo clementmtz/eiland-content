@@ -1,0 +1,147 @@
+{
+  "id": "a2-weekend",
+  "emoji": "💬",
+  "title_fr": "Raconter ton week-end",
+  "level": "A2",
+  "order": 130,
+  "goal_fr": "Raconter simplement ce que tu as fait.",
+  "sentences": [
+    {
+      "id": "weekend-001",
+      "nl": "Hoe was je weekend?",
+      "fr": "C'était comment, ton week-end ?",
+      "words": [
+        {"w":"Hoe","l":"hoe","fr":"comment"},
+        {"w":"was","l":"zijn","fr":"était"},
+        {"w":"je","l":"jouw","fr":"ton"},
+        {"w":"weekend","l":"weekend","fr":"week-end"}
+      ]
+    },
+    {
+      "id": "weekend-002",
+      "nl": "Het was heel plezant!",
+      "fr": "C'était vraiment chouette !",
+      "note": "« Plezant » (du français « plaisant ») = sympa, très flamand.",
+      "words": [
+        {"w":"Het","l":"het","fr":"ce"},
+        {"w":"was","l":"zijn","fr":"était"},
+        {"w":"heel","l":"heel","fr":"très"},
+        {"w":"plezant","l":"plezant","fr":"chouette"}
+      ]
+    },
+    {
+      "id": "weekend-003",
+      "nl": "Zaterdag heb ik met vrienden gefietst.",
+      "fr": "Samedi, j'ai fait du vélo avec des amis.",
+      "note": "Au passé : « hebben » + le participe (ge…t) tout à la fin.",
+      "words": [
+        {"w":"Zaterdag","l":"zaterdag","fr":"samedi"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"met","l":"met","fr":"avec"},
+        {"w":"vrienden","l":"vriend","fr":"amis"},
+        {"w":"gefietst","l":"fietsen","fr":"fait du vélo"}
+      ]
+    },
+    {
+      "id": "weekend-004",
+      "nl": "Zondag ben ik gewoon thuis gebleven.",
+      "fr": "Dimanche, je suis simplement resté à la maison.",
+      "note": "Comme en français, certains verbes prennent « zijn » (être) au passé.",
+      "words": [
+        {"w":"Zondag","l":"zondag","fr":"dimanche"},
+        {"w":"ben","l":"zijn","fr":"suis"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"gewoon","l":"gewoon","fr":"simplement"},
+        {"w":"thuis","l":"thuis","fr":"à la maison"},
+        {"w":"gebleven","l":"blijven","fr":"resté"}
+      ]
+    },
+    {
+      "id": "weekend-005",
+      "nl": "Ik ben naar de kust geweest.",
+      "fr": "Je suis allé à la côte.",
+      "note": "« De kust » = la côte belge (Ostende, Knokke…).",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"ben","l":"zijn","fr":"suis"},
+        {"w":"naar","l":"naar","fr":"à"},
+        {"w":"de","l":"de","fr":"la"},
+        {"w":"kust","l":"kust","fr":"côte"},
+        {"w":"geweest","l":"zijn","fr":"allé (été)"}
+      ]
+    },
+    {
+      "id": "weekend-006",
+      "nl": "We hebben lekker gegeten in de stad.",
+      "fr": "On a bien mangé en ville.",
+      "words": [
+        {"w":"We","l":"wij","fr":"on"},
+        {"w":"hebben","l":"hebben","fr":"a"},
+        {"w":"lekker","l":"lekker","fr":"bien (bon)"},
+        {"w":"gegeten","l":"eten","fr":"mangé"},
+        {"w":"in","l":"in","fr":"en"},
+        {"w":"de","l":"de","fr":"la"},
+        {"w":"stad","l":"stad","fr":"ville"}
+      ]
+    },
+    {
+      "id": "weekend-007",
+      "nl": "Wat heb jij gedaan dit weekend?",
+      "fr": "Et toi, tu as fait quoi ce week-end ?",
+      "words": [
+        {"w":"Wat","l":"wat","fr":"quoi"},
+        {"w":"heb","l":"hebben","fr":"as"},
+        {"w":"jij","l":"jij","fr":"toi"},
+        {"w":"gedaan","l":"doen","fr":"fait"},
+        {"w":"dit","l":"dit","fr":"ce"},
+        {"w":"weekend","l":"weekend","fr":"week-end"}
+      ]
+    },
+    {
+      "id": "weekend-008",
+      "nl": "Niet veel, ik was heel moe.",
+      "fr": "Pas grand-chose, j'étais très fatigué.",
+      "words": [
+        {"w":"Niet","l":"niet","fr":"pas"},
+        {"w":"veel","l":"veel","fr":"beaucoup"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"was","l":"zijn","fr":"étais"},
+        {"w":"heel","l":"heel","fr":"très"},
+        {"w":"moe","l":"moe","fr":"fatigué"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"pas grand-chose"}
+      ]
+    },
+    {
+      "id": "weekend-009",
+      "nl": "Het weer was slecht, het heeft veel geregend.",
+      "fr": "Il faisait mauvais, il a beaucoup plu.",
+      "words": [
+        {"w":"Het","l":"het","fr":"le"},
+        {"w":"weer","l":"weer","fr":"temps (météo)"},
+        {"w":"was","l":"zijn","fr":"était"},
+        {"w":"slecht","l":"slecht","fr":"mauvais"},
+        {"w":"het","l":"het","fr":"il"},
+        {"w":"heeft","l":"hebben","fr":"a"},
+        {"w":"veel","l":"veel","fr":"beaucoup"},
+        {"w":"geregend","l":"regenen","fr":"plu"}
+      ]
+    },
+    {
+      "id": "weekend-010",
+      "nl": "Ik heb een goeie film gezien.",
+      "fr": "J'ai vu un bon film.",
+      "note": "« Goeie » est la forme parlée de « goede » (bon).",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"een","l":"een","fr":"un"},
+        {"w":"goeie","l":"goed","fr":"bon"},
+        {"w":"film","l":"film","fr":"film"},
+        {"w":"gezien","l":"zien","fr":"vu"}
+      ]
+    }
+  ]
+}

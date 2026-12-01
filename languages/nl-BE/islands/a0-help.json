@@ -1,0 +1,128 @@
+{
+  "id": "a0-help",
+  "emoji": "🤔",
+  "title_fr": "Je ne comprends pas",
+  "level": "A0",
+  "order": 30,
+  "goal_fr": "Dire que tu ne comprends pas et faire répéter.",
+  "sentences": [
+    {
+      "id": "help-001",
+      "nl": "Ik leer Nederlands.",
+      "fr": "J'apprends le néerlandais.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"leer","l":"leren","fr":"apprends"},
+        {"w":"Nederlands","l":"nederlands","fr":"néerlandais"}
+      ]
+    },
+    {
+      "id": "help-002",
+      "nl": "Ik spreek een beetje Nederlands.",
+      "fr": "Je parle un peu néerlandais.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"spreek","l":"spreken","fr":"parle"},
+        {"w":"een","l":"een","fr":"un"},
+        {"w":"beetje","l":"beetje","fr":"peu"},
+        {"w":"Nederlands","l":"nederlands","fr":"néerlandais"}
+      ],
+      "chunks": [
+        {"from":2,"to":4,"fr":"un peu"}
+      ]
+    },
+    {
+      "id": "help-003",
+      "nl": "Spreekt u Frans?",
+      "fr": "Vous parlez français ?",
+      "words": [
+        {"w":"Spreekt","l":"spreken","fr":"parlez"},
+        {"w":"u","l":"u","fr":"vous"},
+        {"w":"Frans","l":"frans","fr":"français"}
+      ]
+    },
+    {
+      "id": "help-004",
+      "nl": "Ik versta het niet.",
+      "fr": "Je ne comprends pas.",
+      "note": "En Flandre, on dit souvent « verstaan » pour « comprendre ».",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"versta","l":"verstaan","fr":"comprends"},
+        {"w":"het","l":"het","fr":"le"},
+        {"w":"niet","l":"niet","fr":"pas"}
+      ]
+    },
+    {
+      "id": "help-005",
+      "nl": "Pardon?",
+      "fr": "Pardon ? / Comment ?",
+      "words": [
+        {"w":"Pardon","l":"pardon","fr":"pardon"}
+      ]
+    },
+    {
+      "id": "help-006",
+      "nl": "Nog een keer, alstublieft.",
+      "fr": "Encore une fois, s'il vous plaît.",
+      "note": "Avec un ami : « alsjeblieft ».",
+      "words": [
+        {"w":"Nog","l":"nog","fr":"encore"},
+        {"w":"een","l":"een","fr":"une"},
+        {"w":"keer","l":"keer","fr":"fois"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ],
+      "chunks": [
+        {"from":0,"to":3,"fr":"encore une fois"}
+      ]
+    },
+    {
+      "id": "help-007",
+      "nl": "Een beetje trager, alstublieft.",
+      "fr": "Un peu plus lentement, s'il vous plaît.",
+      "words": [
+        {"w":"Een","l":"een","fr":"un"},
+        {"w":"beetje","l":"beetje","fr":"peu"},
+        {"w":"trager","l":"traag","fr":"plus lentement"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"un peu"}
+      ]
+    },
+    {
+      "id": "help-008",
+      "nl": "Wat betekent dat?",
+      "fr": "Ça veut dire quoi ?",
+      "words": [
+        {"w":"Wat","l":"wat","fr":"quoi"},
+        {"w":"betekent","l":"betekenen","fr":"veut dire"},
+        {"w":"dat","l":"dat","fr":"ça"}
+      ]
+    },
+    {
+      "id": "help-009",
+      "nl": "Hoe zeg je dat?",
+      "fr": "Comment on dit ça ?",
+      "note": "Ici, « je » veut dire « on ».",
+      "words": [
+        {"w":"Hoe","l":"hoe","fr":"comment"},
+        {"w":"zeg","l":"zeggen","fr":"dit"},
+        {"w":"je","l":"jij","fr":"on (tu)"},
+        {"w":"dat","l":"dat","fr":"ça"}
+      ]
+    },
+    {
+      "id": "help-010",
+      "nl": "Ah oké, ik versta het.",
+      "fr": "Ah d'accord, je comprends.",
+      "words": [
+        {"w":"Ah","l":"ah","fr":"ah"},
+        {"w":"oké","l":"oké","fr":"d'accord"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"versta","l":"verstaan","fr":"comprends"},
+        {"w":"het","l":"het","fr":"le"}
+      ]
+    }
+  ]
+}

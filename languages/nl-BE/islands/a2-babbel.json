@@ -1,0 +1,161 @@
+{
+  "id": "a2-babbel",
+  "emoji": "🍻",
+  "title_fr": "Avec les collègues",
+  "level": "A2",
+  "order": 140,
+  "goal_fr": "Faire la conversation avec tes collègues flamands.",
+  "sentences": [
+    {
+      "id": "babbel-001",
+      "nl": "Ik leer Nederlands omdat ik met jullie wil praten.",
+      "fr": "J'apprends le néerlandais parce que je veux parler avec vous.",
+      "note": "Après « omdat », le verbe conjugué part à la fin.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"leer","l":"leren","fr":"apprends"},
+        {"w":"Nederlands","l":"nederlands","fr":"néerlandais"},
+        {"w":"omdat","l":"omdat","fr":"parce que"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"met","l":"met","fr":"avec"},
+        {"w":"jullie","l":"jullie","fr":"vous"},
+        {"w":"wil","l":"willen","fr":"veux"},
+        {"w":"praten","l":"praten","fr":"parler"}
+      ]
+    },
+    {
+      "id": "babbel-002",
+      "nl": "Mijn Nederlands is nog niet zo goed.",
+      "fr": "Mon néerlandais n'est pas encore très bon.",
+      "words": [
+        {"w":"Mijn","l":"mijn","fr":"mon"},
+        {"w":"Nederlands","l":"nederlands","fr":"néerlandais"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"nog","l":"nog","fr":"encore"},
+        {"w":"niet","l":"niet","fr":"pas"},
+        {"w":"zo","l":"zo","fr":"si"},
+        {"w":"goed","l":"goed","fr":"bon"}
+      ],
+      "chunks": [
+        {"from":3,"to":5,"fr":"pas encore"}
+      ]
+    },
+    {
+      "id": "babbel-003",
+      "nl": "Je spreekt al goed Nederlands!",
+      "fr": "Tu parles déjà bien néerlandais !",
+      "words": [
+        {"w":"Je","l":"jij","fr":"tu"},
+        {"w":"spreekt","l":"spreken","fr":"parles"},
+        {"w":"al","l":"al","fr":"déjà"},
+        {"w":"goed","l":"goed","fr":"bien"},
+        {"w":"Nederlands","l":"nederlands","fr":"néerlandais"}
+      ]
+    },
+    {
+      "id": "babbel-004",
+      "nl": "Je mag gerust Nederlands met mij spreken.",
+      "fr": "Tu peux me parler néerlandais sans problème.",
+      "words": [
+        {"w":"Je","l":"jij","fr":"tu"},
+        {"w":"mag","l":"mogen","fr":"peux"},
+        {"w":"gerust","l":"gerust","fr":"sans souci"},
+        {"w":"Nederlands","l":"nederlands","fr":"néerlandais"},
+        {"w":"met","l":"met","fr":"avec"},
+        {"w":"mij","l":"mij","fr":"moi"},
+        {"w":"spreken","l":"spreken","fr":"parler"}
+      ]
+    },
+    {
+      "id": "babbel-005",
+      "nl": "Amai, het is druk vandaag!",
+      "fr": "Pff, il y a du boulot aujourd'hui !",
+      "note": "« Druk » = très occupé, ou plein de monde.",
+      "words": [
+        {"w":"Amai","l":"amai","fr":"pff"},
+        {"w":"het","l":"het","fr":"il"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"druk","l":"druk","fr":"chargé"},
+        {"w":"vandaag","l":"vandaag","fr":"aujourd'hui"}
+      ]
+    },
+    {
+      "id": "babbel-006",
+      "nl": "Heb je goesting om iets te drinken na het werk?",
+      "fr": "Ça te dit d'aller boire un verre après le travail ?",
+      "words": [
+        {"w":"Heb","l":"hebben","fr":"as"},
+        {"w":"je","l":"jij","fr":"tu"},
+        {"w":"goesting","l":"goesting","fr":"envie"},
+        {"w":"om","l":"om","fr":"de"},
+        {"w":"iets","l":"iets","fr":"quelque chose"},
+        {"w":"te","l":"te","fr":"(+ infinitif)"},
+        {"w":"drinken","l":"drinken","fr":"boire"},
+        {"w":"na","l":"na","fr":"après"},
+        {"w":"het","l":"het","fr":"le"},
+        {"w":"werk","l":"werk","fr":"travail"}
+      ],
+      "chunks": [
+        {"from":0,"to":4,"fr":"tu as envie de"},
+        {"from":4,"to":7,"fr":"boire un verre"}
+      ]
+    },
+    {
+      "id": "babbel-007",
+      "nl": "Ja, als ik niet te lang moet werken.",
+      "fr": "Oui, si je ne dois pas travailler trop longtemps.",
+      "note": "Après « als » (si), le verbe conjugué part aussi à la fin.",
+      "words": [
+        {"w":"Ja","l":"ja","fr":"oui"},
+        {"w":"als","l":"als","fr":"si"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"niet","l":"niet","fr":"pas"},
+        {"w":"te","l":"te","fr":"trop"},
+        {"w":"lang","l":"lang","fr":"longtemps"},
+        {"w":"moet","l":"moeten","fr":"dois"},
+        {"w":"werken","l":"werken","fr":"travailler"}
+      ]
+    },
+    {
+      "id": "babbel-008",
+      "nl": "Wat ga je doen in de vakantie?",
+      "fr": "Qu'est-ce que tu vas faire pendant les vacances ?",
+      "words": [
+        {"w":"Wat","l":"wat","fr":"quoi"},
+        {"w":"ga","l":"gaan","fr":"vas"},
+        {"w":"je","l":"jij","fr":"tu"},
+        {"w":"doen","l":"doen","fr":"faire"},
+        {"w":"in","l":"in","fr":"pendant"},
+        {"w":"de","l":"de","fr":"les"},
+        {"w":"vakantie","l":"vakantie","fr":"vacances"}
+      ]
+    },
+    {
+      "id": "babbel-009",
+      "nl": "Ik ga een week naar Spanje.",
+      "fr": "Je vais une semaine en Espagne.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"ga","l":"gaan","fr":"vais"},
+        {"w":"een","l":"een","fr":"une"},
+        {"w":"week","l":"week","fr":"semaine"},
+        {"w":"naar","l":"naar","fr":"en"},
+        {"w":"Spanje","l":"spanje","fr":"Espagne"}
+      ]
+    },
+    {
+      "id": "babbel-010",
+      "nl": "Merci voor de koffie, het was plezant!",
+      "fr": "Merci pour le café, c'était sympa !",
+      "words": [
+        {"w":"Merci","l":"merci","fr":"merci"},
+        {"w":"voor","l":"voor","fr":"pour"},
+        {"w":"de","l":"de","fr":"le"},
+        {"w":"koffie","l":"koffie","fr":"café"},
+        {"w":"het","l":"het","fr":"ce"},
+        {"w":"was","l":"zijn","fr":"était"},
+        {"w":"plezant","l":"plezant","fr":"sympa"}
+      ]
+    }
+  ]
+}

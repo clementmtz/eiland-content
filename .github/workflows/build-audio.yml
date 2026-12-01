@@ -6,6 +6,7 @@ on:
     paths:
       - "languages/**/islands/**"
       - "languages/**/language.json"
+      - "languages/**/lexicon.json"
       - "scripts/**"
       - ".github/workflows/build-audio.yml"
   pull_request:

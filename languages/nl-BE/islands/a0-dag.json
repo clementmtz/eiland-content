@@ -1,0 +1,139 @@
+{
+  "id": "a0-dag",
+  "emoji": "👋",
+  "title_fr": "Dire bonjour",
+  "level": "A0",
+  "order": 10,
+  "goal_fr": "Saluer, remercier, t'excuser et dire au revoir.",
+  "sentences": [
+    {
+      "id": "dag-001",
+      "nl": "Dag!",
+      "fr": "Bonjour !",
+      "note": "« Dag » sert à dire bonjour ET au revoir.",
+      "words": [
+        {"w":"Dag","l":"dag","fr":"bonjour"}
+      ]
+    },
+    {
+      "id": "dag-002",
+      "nl": "Goeiemorgen!",
+      "fr": "Bonjour ! (le matin)",
+      "note": "Le « g » se dit au fond de la gorge, comme un « r » soufflé.",
+      "words": [
+        {"w":"Goeiemorgen","l":"goeiemorgen","fr":"bonjour (le matin)"}
+      ]
+    },
+    {
+      "id": "dag-003",
+      "nl": "Hoe gaat het?",
+      "fr": "Comment ça va ?",
+      "words": [
+        {"w":"Hoe","l":"hoe","fr":"comment"},
+        {"w":"gaat","l":"gaan","fr":"va"},
+        {"w":"het","l":"het","fr":"ça"}
+      ],
+      "chunks": [
+        {"from":0,"to":3,"fr":"comment ça va ?"}
+      ]
+    },
+    {
+      "id": "dag-004",
+      "nl": "Goed, en met jou?",
+      "fr": "Bien, et toi ?",
+      "note": "Plus poli : « en met u? » (et vous ?).",
+      "words": [
+        {"w":"Goed","l":"goed","fr":"bien"},
+        {"w":"en","l":"en","fr":"et"},
+        {"w":"met","l":"met","fr":"avec"},
+        {"w":"jou","l":"jij","fr":"toi"}
+      ],
+      "chunks": [
+        {"from":1,"to":4,"fr":"et toi ?"}
+      ]
+    },
+    {
+      "id": "dag-005",
+      "nl": "Ça va, merci.",
+      "fr": "Ça va, merci.",
+      "note": "En Flandre, « ça va » et « merci » sont très courants à l'oral.",
+      "words": [
+        {"w":"Ça","l":"ça","fr":"ça"},
+        {"w":"va","l":"va","fr":"va"},
+        {"w":"merci","l":"merci","fr":"merci"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"ça va"}
+      ]
+    },
+    {
+      "id": "dag-006",
+      "nl": "Dank u wel!",
+      "fr": "Merci beaucoup !",
+      "note": "Avec un ami : « dank je wel ».",
+      "words": [
+        {"w":"Dank","l":"dank","fr":"merci"},
+        {"w":"u","l":"u","fr":"vous"},
+        {"w":"wel","l":"wel","fr":"bien"}
+      ],
+      "chunks": [
+        {"from":0,"to":3,"fr":"merci beaucoup"}
+      ]
+    },
+    {
+      "id": "dag-007",
+      "nl": "Graag gedaan.",
+      "fr": "De rien.",
+      "words": [
+        {"w":"Graag","l":"graag","fr":"volontiers"},
+        {"w":"gedaan","l":"doen","fr":"fait"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"de rien"}
+      ]
+    },
+    {
+      "id": "dag-008",
+      "nl": "Sorry!",
+      "fr": "Pardon ! / Désolé !",
+      "words": [
+        {"w":"Sorry","l":"sorry","fr":"pardon, désolé"}
+      ]
+    },
+    {
+      "id": "dag-009",
+      "nl": "Geen probleem.",
+      "fr": "Pas de problème.",
+      "words": [
+        {"w":"Geen","l":"geen","fr":"pas de"},
+        {"w":"probleem","l":"probleem","fr":"problème"}
+      ]
+    },
+    {
+      "id": "dag-010",
+      "nl": "Tot straks!",
+      "fr": "À tout à l'heure !",
+      "words": [
+        {"w":"Tot","l":"tot","fr":"jusqu'à"},
+        {"w":"straks","l":"straks","fr":"tout à l'heure"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"à tout à l'heure"}
+      ]
+    },
+    {
+      "id": "dag-011",
+      "nl": "Dag, tot ziens!",
+      "fr": "Au revoir !",
+      "note": "« ie » se dit « i » : « zins ».",
+      "words": [
+        {"w":"Dag","l":"dag","fr":"au revoir"},
+        {"w":"tot","l":"tot","fr":"jusqu'à"},
+        {"w":"ziens","l":"zien","fr":"voir"}
+      ],
+      "chunks": [
+        {"from":1,"to":3,"fr":"au revoir"}
+      ]
+    }
+  ]
+}

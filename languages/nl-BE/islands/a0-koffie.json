@@ -1,0 +1,141 @@
+{
+  "id": "a0-koffie",
+  "emoji": "☕",
+  "title_fr": "Au café",
+  "level": "A0",
+  "order": 60,
+  "goal_fr": "Commander à boire et à manger, puis payer.",
+  "sentences": [
+    {
+      "id": "koffie-001",
+      "nl": "Een koffie, alstublieft.",
+      "fr": "Un café, s'il vous plaît.",
+      "words": [
+        {"w":"Een","l":"een","fr":"un"},
+        {"w":"koffie","l":"koffie","fr":"café"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ]
+    },
+    {
+      "id": "koffie-002",
+      "nl": "Ik wil graag een thee.",
+      "fr": "Je voudrais un thé.",
+      "note": "« Ik wil graag » = je voudrais ; en Flandre, on entend aussi « ik had graag ».",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"wil","l":"willen","fr":"veux"},
+        {"w":"graag","l":"graag","fr":"volontiers"},
+        {"w":"een","l":"een","fr":"un"},
+        {"w":"thee","l":"thee","fr":"thé"}
+      ],
+      "chunks": [
+        {"from":1,"to":3,"fr":"voudrais"}
+      ]
+    },
+    {
+      "id": "koffie-003",
+      "nl": "Voor mij een pintje.",
+      "fr": "Pour moi, une bière.",
+      "note": "« Een pintje » = un verre de bière pression, très belge.",
+      "words": [
+        {"w":"Voor","l":"voor","fr":"pour"},
+        {"w":"mij","l":"mij","fr":"moi"},
+        {"w":"een","l":"een","fr":"une"},
+        {"w":"pintje","l":"pintje","fr":"bière pression"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"pour moi"}
+      ]
+    },
+    {
+      "id": "koffie-004",
+      "nl": "Een spa, alstublieft.",
+      "fr": "Une eau, s'il vous plaît.",
+      "note": "En Belgique, « spa » = eau en bouteille ; « spa rood » = eau pétillante.",
+      "words": [
+        {"w":"Een","l":"een","fr":"une"},
+        {"w":"spa","l":"spa","fr":"eau minérale"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ]
+    },
+    {
+      "id": "koffie-005",
+      "nl": "Een brood, alstublieft.",
+      "fr": "Un pain, s'il vous plaît.",
+      "words": [
+        {"w":"Een","l":"een","fr":"un"},
+        {"w":"brood","l":"brood","fr":"pain"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ]
+    },
+    {
+      "id": "koffie-006",
+      "nl": "Vier pistolets, alstublieft.",
+      "fr": "Quatre petits pains, s'il vous plaît.",
+      "note": "Le « pistolet » est le petit pain rond de Bruxelles ; on le dit à la française.",
+      "words": [
+        {"w":"Vier","l":"vier","fr":"quatre"},
+        {"w":"pistolets","l":"pistolet","fr":"petits pains"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ]
+    },
+    {
+      "id": "koffie-007",
+      "nl": "Anders nog iets?",
+      "fr": "Et avec ceci ?",
+      "words": [
+        {"w":"Anders","l":"anders","fr":"autre"},
+        {"w":"nog","l":"nog","fr":"encore"},
+        {"w":"iets","l":"iets","fr":"quelque chose"}
+      ],
+      "chunks": [
+        {"from":0,"to":3,"fr":"et avec ceci ?"}
+      ]
+    },
+    {
+      "id": "koffie-008",
+      "nl": "Nee, dat is alles.",
+      "fr": "Non, ce sera tout.",
+      "words": [
+        {"w":"Nee","l":"nee","fr":"non"},
+        {"w":"dat","l":"dat","fr":"ça"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"alles","l":"alles","fr":"tout"}
+      ],
+      "chunks": [
+        {"from":1,"to":4,"fr":"c'est tout"}
+      ]
+    },
+    {
+      "id": "koffie-009",
+      "nl": "Mag ik de rekening?",
+      "fr": "Je peux avoir l'addition ?",
+      "words": [
+        {"w":"Mag","l":"mogen","fr":"puis"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"de","l":"de","fr":"l'"},
+        {"w":"rekening","l":"rekening","fr":"addition"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"je peux avoir"}
+      ]
+    },
+    {
+      "id": "koffie-010",
+      "nl": "Smakelijk!",
+      "fr": "Bon appétit !",
+      "words": [
+        {"w":"Smakelijk","l":"smakelijk","fr":"bon appétit"}
+      ]
+    },
+    {
+      "id": "koffie-011",
+      "nl": "Schol!",
+      "fr": "Santé !",
+      "note": "On dit aussi « santé ! » en Flandre.",
+      "words": [
+        {"w":"Schol","l":"schol","fr":"santé"}
+      ]
+    }
+  ]
+}

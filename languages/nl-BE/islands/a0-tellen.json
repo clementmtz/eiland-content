@@ -1,0 +1,120 @@
+{
+  "id": "a0-tellen",
+  "emoji": "🔢",
+  "title_fr": "Chiffres et prix",
+  "level": "A0",
+  "order": 50,
+  "goal_fr": "Compter jusqu'à dix et comprendre un prix.",
+  "sentences": [
+    {
+      "id": "tellen-001",
+      "nl": "Eén, twee, drie.",
+      "fr": "Un, deux, trois.",
+      "note": "« ee » se dit « é » : « twee » ≈ « tvé ».",
+      "words": [
+        {"w":"Eén","l":"één","fr":"un"},
+        {"w":"twee","l":"twee","fr":"deux"},
+        {"w":"drie","l":"drie","fr":"trois"}
+      ]
+    },
+    {
+      "id": "tellen-002",
+      "nl": "Vier, vijf, zes.",
+      "fr": "Quatre, cinq, six.",
+      "words": [
+        {"w":"Vier","l":"vier","fr":"quatre"},
+        {"w":"vijf","l":"vijf","fr":"cinq"},
+        {"w":"zes","l":"zes","fr":"six"}
+      ]
+    },
+    {
+      "id": "tellen-003",
+      "nl": "Zeven, acht, negen, tien.",
+      "fr": "Sept, huit, neuf, dix.",
+      "note": "« ch » et « g » : le même son, au fond de la gorge.",
+      "words": [
+        {"w":"Zeven","l":"zeven","fr":"sept"},
+        {"w":"acht","l":"acht","fr":"huit"},
+        {"w":"negen","l":"negen","fr":"neuf"},
+        {"w":"tien","l":"tien","fr":"dix"}
+      ]
+    },
+    {
+      "id": "tellen-004",
+      "nl": "Hoeveel kost dat?",
+      "fr": "Ça coûte combien ?",
+      "words": [
+        {"w":"Hoeveel","l":"hoeveel","fr":"combien"},
+        {"w":"kost","l":"kosten","fr":"coûte"},
+        {"w":"dat","l":"dat","fr":"ça"}
+      ]
+    },
+    {
+      "id": "tellen-005",
+      "nl": "Drie euro.",
+      "fr": "Trois euros.",
+      "note": "Pas de « s » au pluriel : « drie euro ».",
+      "words": [
+        {"w":"Drie","l":"drie","fr":"trois"},
+        {"w":"euro","l":"euro","fr":"euros"}
+      ]
+    },
+    {
+      "id": "tellen-006",
+      "nl": "Twee euro vijftig.",
+      "fr": "Deux euros cinquante.",
+      "words": [
+        {"w":"Twee","l":"twee","fr":"deux"},
+        {"w":"euro","l":"euro","fr":"euros"},
+        {"w":"vijftig","l":"vijftig","fr":"cinquante"}
+      ]
+    },
+    {
+      "id": "tellen-007",
+      "nl": "Amai, dat is duur!",
+      "fr": "Waouh, c'est cher !",
+      "words": [
+        {"w":"Amai","l":"amai","fr":"waouh"},
+        {"w":"dat","l":"dat","fr":"ça"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"duur","l":"duur","fr":"cher"}
+      ]
+    },
+    {
+      "id": "tellen-008",
+      "nl": "Hoeveel is het samen?",
+      "fr": "Ça fait combien en tout ?",
+      "words": [
+        {"w":"Hoeveel","l":"hoeveel","fr":"combien"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"het","l":"het","fr":"ça"},
+        {"w":"samen","l":"samen","fr":"en tout"}
+      ]
+    },
+    {
+      "id": "tellen-009",
+      "nl": "Met de kaart, alstublieft.",
+      "fr": "Par carte, s'il vous plaît.",
+      "words": [
+        {"w":"Met","l":"met","fr":"avec"},
+        {"w":"de","l":"de","fr":"la"},
+        {"w":"kaart","l":"kaart","fr":"carte"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ],
+      "chunks": [
+        {"from":0,"to":3,"fr":"par carte"}
+      ]
+    },
+    {
+      "id": "tellen-010",
+      "nl": "Alstublieft, tien euro.",
+      "fr": "Voilà, dix euros.",
+      "note": "En Belgique, « alstublieft » veut aussi dire « voilà » quand on tend quelque chose.",
+      "words": [
+        {"w":"Alstublieft","l":"alstublieft","fr":"voilà"},
+        {"w":"tien","l":"tien","fr":"dix"},
+        {"w":"euro","l":"euro","fr":"euros"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "a1-uur",
+  "emoji": "🕒",
+  "title_fr": "L'heure et les jours",
+  "level": "A1",
+  "order": 70,
+  "goal_fr": "Dire l'heure et parler de ta semaine.",
+  "sentences": [
+    {
+      "id": "uur-001",
+      "nl": "Hoe laat is het?",
+      "fr": "Quelle heure est-il ?",
+      "words": [
+        {"w":"Hoe","l":"hoe","fr":"comment"},
+        {"w":"laat","l":"laat","fr":"tard"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"het","l":"het","fr":"il"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"quelle heure"}
+      ]
+    },
+    {
+      "id": "uur-002",
+      "nl": "Het is drie uur.",
+      "fr": "Il est trois heures.",
+      "note": "Comme pour « euro », pas de pluriel : « drie uur ».",
+      "words": [
+        {"w":"Het","l":"het","fr":"il"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"drie","l":"drie","fr":"trois"},
+        {"w":"uur","l":"uur","fr":"heures"}
+      ]
+    },
+    {
+      "id": "uur-003",
+      "nl": "Het is half vier.",
+      "fr": "Il est trois heures et demie.",
+      "note": "Piège : « half vier » = la demie AVANT quatre, donc 3 h 30.",
+      "words": [
+        {"w":"Het","l":"het","fr":"il"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"half","l":"half","fr":"demi"},
+        {"w":"vier","l":"vier","fr":"quatre"}
+      ],
+      "chunks": [
+        {"from":2,"to":4,"fr":"trois heures et demie"}
+      ]
+    },
+    {
+      "id": "uur-004",
+      "nl": "Wat doe je vandaag?",
+      "fr": "Tu fais quoi aujourd'hui ?",
+      "words": [
+        {"w":"Wat","l":"wat","fr":"quoi"},
+        {"w":"doe","l":"doen","fr":"fais"},
+        {"w":"je","l":"jij","fr":"tu"},
+        {"w":"vandaag","l":"vandaag","fr":"aujourd'hui"}
+      ]
+    },
+    {
+      "id": "uur-005",
+      "nl": "Morgen werk ik niet.",
+      "fr": "Demain, je ne travaille pas.",
+      "note": "Si la phrase commence par « morgen », le verbe passe avant « ik ».",
+      "words": [
+        {"w":"Morgen","l":"morgen","fr":"demain"},
+        {"w":"werk","l":"werken","fr":"travaille"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"niet","l":"niet","fr":"pas"}
+      ]
+    },
+    {
+      "id": "uur-006",
+      "nl": "Op vrijdag werk ik thuis.",
+      "fr": "Le vendredi, je travaille à la maison.",
+      "note": "« ui » se dit à peu près « euy », un son qui n'existe pas en français.",
+      "words": [
+        {"w":"Op","l":"op","fr":"le"},
+        {"w":"vrijdag","l":"vrijdag","fr":"vendredi"},
+        {"w":"werk","l":"werken","fr":"travaille"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"thuis","l":"thuis","fr":"à la maison"}
+      ]
+    },
+    {
+      "id": "uur-007",
+      "nl": "Ik begin om negen uur.",
+      "fr": "Je commence à neuf heures.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"begin","l":"beginnen","fr":"commence"},
+        {"w":"om","l":"om","fr":"à"},
+        {"w":"negen","l":"negen","fr":"neuf"},
+        {"w":"uur","l":"uur","fr":"heures"}
+      ]
+    },
+    {
+      "id": "uur-008",
+      "nl": "Heb je tijd om twee uur?",
+      "fr": "Tu as le temps à deux heures ?",
+      "words": [
+        {"w":"Heb","l":"hebben","fr":"as"},
+        {"w":"je","l":"jij","fr":"tu"},
+        {"w":"tijd","l":"tijd","fr":"temps"},
+        {"w":"om","l":"om","fr":"à"},
+        {"w":"twee","l":"twee","fr":"deux"},
+        {"w":"uur","l":"uur","fr":"heures"}
+      ]
+    },
+    {
+      "id": "uur-009",
+      "nl": "Oké, tot maandag dan!",
+      "fr": "D'accord, à lundi alors !",
+      "words": [
+        {"w":"Oké","l":"oké","fr":"d'accord"},
+        {"w":"tot","l":"tot","fr":"jusqu'à"},
+        {"w":"maandag","l":"maandag","fr":"lundi"},
+        {"w":"dan","l":"dan","fr":"alors"}
+      ],
+      "chunks": [
+        {"from":1,"to":3,"fr":"à lundi"}
+      ]
+    },
+    {
+      "id": "uur-010",
+      "nl": "Het weekend is te kort!",
+      "fr": "Le week-end est trop court !",
+      "words": [
+        {"w":"Het","l":"het","fr":"le"},
+        {"w":"weekend","l":"weekend","fr":"week-end"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"te","l":"te","fr":"trop"},
+        {"w":"kort","l":"kort","fr":"court"}
+      ]
+    }
+  ]
+}

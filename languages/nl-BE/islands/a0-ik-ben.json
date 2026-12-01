@@ -1,0 +1,133 @@
+{
+  "id": "a0-ik-ben",
+  "emoji": "🙋",
+  "title_fr": "Me présenter",
+  "level": "A0",
+  "order": 20,
+  "goal_fr": "Dire ton nom, d'où tu viens et où tu habites.",
+  "sentences": [
+    {
+      "id": "ikben-001",
+      "nl": "Ik ben Clément.",
+      "fr": "Je suis Clément.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"ben","l":"zijn","fr":"suis"},
+        {"w":"Clément","l":"clément","fr":"Clément"}
+      ]
+    },
+    {
+      "id": "ikben-002",
+      "nl": "Hoe heet je?",
+      "fr": "Comment tu t'appelles ?",
+      "note": "« je » se prononce « ye ».",
+      "words": [
+        {"w":"Hoe","l":"hoe","fr":"comment"},
+        {"w":"heet","l":"heten","fr":"t'appelles"},
+        {"w":"je","l":"jij","fr":"tu"}
+      ]
+    },
+    {
+      "id": "ikben-003",
+      "nl": "Ik heet Clément.",
+      "fr": "Je m'appelle Clément.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"heet","l":"heten","fr":"m'appelle"},
+        {"w":"Clément","l":"clément","fr":"Clément"}
+      ]
+    },
+    {
+      "id": "ikben-004",
+      "nl": "Aangenaam!",
+      "fr": "Enchanté !",
+      "note": "« aa » est un « a » long : « aan-khe-naam ».",
+      "words": [
+        {"w":"Aangenaam","l":"aangenaam","fr":"enchanté"}
+      ]
+    },
+    {
+      "id": "ikben-005",
+      "nl": "Ik ben Frans.",
+      "fr": "Je suis français.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"ben","l":"zijn","fr":"suis"},
+        {"w":"Frans","l":"frans","fr":"français"}
+      ]
+    },
+    {
+      "id": "ikben-006",
+      "nl": "Ik kom uit Frankrijk.",
+      "fr": "Je viens de France.",
+      "note": "« ij » se dit à peu près comme « eil » dans « soleil ».",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"kom","l":"komen","fr":"viens"},
+        {"w":"uit","l":"uit","fr":"de"},
+        {"w":"Frankrijk","l":"frankrijk","fr":"France"}
+      ],
+      "chunks": [
+        {"from":1,"to":3,"fr":"viens de"}
+      ]
+    },
+    {
+      "id": "ikben-007",
+      "nl": "Ik woon in Brussel.",
+      "fr": "J'habite à Bruxelles.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"woon","l":"wonen","fr":"habite"},
+        {"w":"in","l":"in","fr":"à"},
+        {"w":"Brussel","l":"brussel","fr":"Bruxelles"}
+      ]
+    },
+    {
+      "id": "ikben-008",
+      "nl": "En jij?",
+      "fr": "Et toi ?",
+      "words": [
+        {"w":"En","l":"en","fr":"et"},
+        {"w":"jij","l":"jij","fr":"toi"}
+      ]
+    },
+    {
+      "id": "ikben-009",
+      "nl": "Waar woon je?",
+      "fr": "Tu habites où ?",
+      "note": "Quand « je » suit le verbe, le « t » tombe : « woon je? ».",
+      "words": [
+        {"w":"Waar","l":"waar","fr":"où"},
+        {"w":"woon","l":"wonen","fr":"habites"},
+        {"w":"je","l":"jij","fr":"tu"}
+      ]
+    },
+    {
+      "id": "ikben-010",
+      "nl": "Ik ben dertig jaar.",
+      "fr": "J'ai trente ans.",
+      "note": "Pour l'âge, on dit « je suis trente ans ».",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"ben","l":"zijn","fr":"ai (suis)"},
+        {"w":"dertig","l":"dertig","fr":"trente"},
+        {"w":"jaar","l":"jaar","fr":"ans"}
+      ]
+    },
+    {
+      "id": "ikben-011",
+      "nl": "Dit is Pieter, mijn collega.",
+      "fr": "Voici Pieter, mon collègue.",
+      "words": [
+        {"w":"Dit","l":"dit","fr":"ceci"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"Pieter","l":"pieter","fr":"Pieter"},
+        {"w":"mijn","l":"mijn","fr":"mon"},
+        {"w":"collega","l":"collega","fr":"collègue"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"voici"}
+      ]
+    }
+  ]
+}

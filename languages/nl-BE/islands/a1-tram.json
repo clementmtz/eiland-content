@@ -1,0 +1,143 @@
+{
+  "id": "a1-tram",
+  "emoji": "🚋",
+  "title_fr": "En ville",
+  "level": "A1",
+  "order": 90,
+  "goal_fr": "Demander ton chemin et prendre le train ou le tram.",
+  "sentences": [
+    {
+      "id": "tram-001",
+      "nl": "Waar is het station?",
+      "fr": "Où est la gare ?",
+      "words": [
+        {"w":"Waar","l":"waar","fr":"où"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"het","l":"het","fr":"la"},
+        {"w":"station","l":"station","fr":"gare"}
+      ]
+    },
+    {
+      "id": "tram-002",
+      "nl": "Is het ver van hier?",
+      "fr": "C'est loin d'ici ?",
+      "words": [
+        {"w":"Is","l":"zijn","fr":"est"},
+        {"w":"het","l":"het","fr":"ce"},
+        {"w":"ver","l":"ver","fr":"loin"},
+        {"w":"van","l":"van","fr":"de"},
+        {"w":"hier","l":"hier","fr":"ici"}
+      ]
+    },
+    {
+      "id": "tram-003",
+      "nl": "Nee, het is hier dichtbij.",
+      "fr": "Non, c'est tout près d'ici.",
+      "words": [
+        {"w":"Nee","l":"nee","fr":"non"},
+        {"w":"het","l":"het","fr":"ce"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"hier","l":"hier","fr":"ici"},
+        {"w":"dichtbij","l":"dichtbij","fr":"tout près"}
+      ]
+    },
+    {
+      "id": "tram-004",
+      "nl": "Ga rechtdoor en dan links.",
+      "fr": "Va tout droit, puis à gauche.",
+      "words": [
+        {"w":"Ga","l":"gaan","fr":"va"},
+        {"w":"rechtdoor","l":"rechtdoor","fr":"tout droit"},
+        {"w":"en","l":"en","fr":"et"},
+        {"w":"dan","l":"dan","fr":"puis"},
+        {"w":"links","l":"links","fr":"à gauche"}
+      ]
+    },
+    {
+      "id": "tram-005",
+      "nl": "Welke tram gaat naar het centrum?",
+      "fr": "Quel tram va au centre ?",
+      "words": [
+        {"w":"Welke","l":"welk","fr":"quel"},
+        {"w":"tram","l":"tram","fr":"tram"},
+        {"w":"gaat","l":"gaan","fr":"va"},
+        {"w":"naar","l":"naar","fr":"vers"},
+        {"w":"het","l":"het","fr":"le"},
+        {"w":"centrum","l":"centrum","fr":"centre"}
+      ]
+    },
+    {
+      "id": "tram-006",
+      "nl": "Ik neem de trein naar Gent.",
+      "fr": "Je prends le train pour Gand.",
+      "note": "« Gent » commence par le « g » de gorge : « khent ».",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"neem","l":"nemen","fr":"prends"},
+        {"w":"de","l":"de","fr":"le"},
+        {"w":"trein","l":"trein","fr":"train"},
+        {"w":"naar","l":"naar","fr":"pour"},
+        {"w":"Gent","l":"gent","fr":"Gand"}
+      ]
+    },
+    {
+      "id": "tram-007",
+      "nl": "Een heen en terug naar Leuven, alstublieft.",
+      "fr": "Un aller-retour pour Louvain, s'il vous plaît.",
+      "note": "« eu » se dit comme en français : « Leu-ven ».",
+      "words": [
+        {"w":"Een","l":"een","fr":"un"},
+        {"w":"heen","l":"heen","fr":"aller"},
+        {"w":"en","l":"en","fr":"et"},
+        {"w":"terug","l":"terug","fr":"retour"},
+        {"w":"naar","l":"naar","fr":"pour"},
+        {"w":"Leuven","l":"leuven","fr":"Louvain"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ],
+      "chunks": [
+        {"from":1,"to":4,"fr":"aller-retour"}
+      ]
+    },
+    {
+      "id": "tram-008",
+      "nl": "Hoe laat vertrekt de trein?",
+      "fr": "À quelle heure part le train ?",
+      "words": [
+        {"w":"Hoe","l":"hoe","fr":"comment"},
+        {"w":"laat","l":"laat","fr":"tard"},
+        {"w":"vertrekt","l":"vertrekken","fr":"part"},
+        {"w":"de","l":"de","fr":"le"},
+        {"w":"trein","l":"trein","fr":"train"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"à quelle heure"}
+      ]
+    },
+    {
+      "id": "tram-009",
+      "nl": "De trein heeft vertraging.",
+      "fr": "Le train a du retard.",
+      "words": [
+        {"w":"De","l":"de","fr":"le"},
+        {"w":"trein","l":"trein","fr":"train"},
+        {"w":"heeft","l":"hebben","fr":"a"},
+        {"w":"vertraging","l":"vertraging","fr":"retard"}
+      ]
+    },
+    {
+      "id": "tram-010",
+      "nl": "Ik ga met de fiets.",
+      "fr": "J'y vais à vélo.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"ga","l":"gaan","fr":"vais"},
+        {"w":"met","l":"met","fr":"avec"},
+        {"w":"de","l":"de","fr":"le"},
+        {"w":"fiets","l":"fiets","fr":"vélo"}
+      ],
+      "chunks": [
+        {"from":2,"to":5,"fr":"à vélo"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "a1-bureau",
+  "emoji": "💼",
+  "title_fr": "Au bureau",
+  "level": "A1",
+  "order": 80,
+  "goal_fr": "Parler simplement de ton travail avec tes collègues.",
+  "sentences": [
+    {
+      "id": "bureau-001",
+      "nl": "Goeiemorgen, alles goed?",
+      "fr": "Bonjour, tout va bien ?",
+      "words": [
+        {"w":"Goeiemorgen","l":"goeiemorgen","fr":"bonjour"},
+        {"w":"alles","l":"alles","fr":"tout"},
+        {"w":"goed","l":"goed","fr":"bien"}
+      ],
+      "chunks": [
+        {"from":1,"to":3,"fr":"tout va bien ?"}
+      ]
+    },
+    {
+      "id": "bureau-002",
+      "nl": "Ik werk op kantoor in Brussel.",
+      "fr": "Je travaille dans un bureau à Bruxelles.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"werk","l":"werken","fr":"travaille"},
+        {"w":"op","l":"op","fr":"à"},
+        {"w":"kantoor","l":"kantoor","fr":"bureau"},
+        {"w":"in","l":"in","fr":"à"},
+        {"w":"Brussel","l":"brussel","fr":"Bruxelles"}
+      ],
+      "chunks": [
+        {"from":2,"to":4,"fr":"au bureau"}
+      ]
+    },
+    {
+      "id": "bureau-003",
+      "nl": "Wat doe je voor werk?",
+      "fr": "Tu fais quoi comme travail ?",
+      "words": [
+        {"w":"Wat","l":"wat","fr":"quoi"},
+        {"w":"doe","l":"doen","fr":"fais"},
+        {"w":"je","l":"jij","fr":"tu"},
+        {"w":"voor","l":"voor","fr":"comme"},
+        {"w":"werk","l":"werk","fr":"travail"}
+      ],
+      "chunks": [
+        {"from":3,"to":5,"fr":"comme travail"}
+      ]
+    },
+    {
+      "id": "bureau-004",
+      "nl": "Mijn collega's zijn Vlaams.",
+      "fr": "Mes collègues sont flamands.",
+      "words": [
+        {"w":"Mijn","l":"mijn","fr":"mes"},
+        {"w":"collega's","l":"collega","fr":"collègues"},
+        {"w":"zijn","l":"zijn","fr":"sont"},
+        {"w":"Vlaams","l":"vlaams","fr":"flamands"}
+      ]
+    },
+    {
+      "id": "bureau-005",
+      "nl": "Sorry, ik ben te laat.",
+      "fr": "Désolé, je suis en retard.",
+      "words": [
+        {"w":"Sorry","l":"sorry","fr":"désolé"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"ben","l":"zijn","fr":"suis"},
+        {"w":"te","l":"te","fr":"trop"},
+        {"w":"laat","l":"laat","fr":"tard"}
+      ],
+      "chunks": [
+        {"from":3,"to":5,"fr":"en retard"}
+      ]
+    },
+    {
+      "id": "bureau-006",
+      "nl": "Hoe laat is de vergadering?",
+      "fr": "À quelle heure est la réunion ?",
+      "words": [
+        {"w":"Hoe","l":"hoe","fr":"comment"},
+        {"w":"laat","l":"laat","fr":"tard"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"de","l":"de","fr":"la"},
+        {"w":"vergadering","l":"vergadering","fr":"réunion"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"à quelle heure"}
+      ]
+    },
+    {
+      "id": "bureau-007",
+      "nl": "De vergadering begint om tien uur.",
+      "fr": "La réunion commence à dix heures.",
+      "words": [
+        {"w":"De","l":"de","fr":"la"},
+        {"w":"vergadering","l":"vergadering","fr":"réunion"},
+        {"w":"begint","l":"beginnen","fr":"commence"},
+        {"w":"om","l":"om","fr":"à"},
+        {"w":"tien","l":"tien","fr":"dix"},
+        {"w":"uur","l":"uur","fr":"heures"}
+      ]
+    },
+    {
+      "id": "bureau-008",
+      "nl": "Zullen we een pauze nemen?",
+      "fr": "On fait une pause ?",
+      "note": "« Zullen we…? » sert à proposer : « et si on… ? ».",
+      "words": [
+        {"w":"Zullen","l":"zullen","fr":"allons"},
+        {"w":"we","l":"wij","fr":"nous"},
+        {"w":"een","l":"een","fr":"une"},
+        {"w":"pauze","l":"pauze","fr":"pause"},
+        {"w":"nemen","l":"nemen","fr":"prendre"}
+      ],
+      "chunks": [
+        {"from":0,"to":2,"fr":"et si on"}
+      ]
+    },
+    {
+      "id": "bureau-009",
+      "nl": "Ik heb vandaag veel werk.",
+      "fr": "J'ai beaucoup de travail aujourd'hui.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"heb","l":"hebben","fr":"ai"},
+        {"w":"vandaag","l":"vandaag","fr":"aujourd'hui"},
+        {"w":"veel","l":"veel","fr":"beaucoup de"},
+        {"w":"werk","l":"werk","fr":"travail"}
+      ]
+    },
+    {
+      "id": "bureau-010",
+      "nl": "Nog een fijne avond!",
+      "fr": "Bonne soirée !",
+      "note": "Se dit en quittant le bureau le soir.",
+      "words": [
+        {"w":"Nog","l":"nog","fr":"encore"},
+        {"w":"een","l":"een","fr":"une"},
+        {"w":"fijne","l":"fijn","fr":"bonne"},
+        {"w":"avond","l":"avond","fr":"soirée"}
+      ],
+      "chunks": [
+        {"from":0,"to":4,"fr":"bonne soirée !"}
+      ]
+    }
+  ]
+}

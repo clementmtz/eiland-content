@@ -1,0 +1,141 @@
+{
+  "id": "a1-winkel",
+  "emoji": "🛒",
+  "title_fr": "Les courses",
+  "level": "A1",
+  "order": 110,
+  "goal_fr": "Faire tes courses et trouver ce que tu cherches.",
+  "sentences": [
+    {
+      "id": "winkel-001",
+      "nl": "Ik moet nog boodschappen doen.",
+      "fr": "Je dois encore faire les courses.",
+      "words": [
+        {"w":"Ik","l":"ik","fr":"je"},
+        {"w":"moet","l":"moeten","fr":"dois"},
+        {"w":"nog","l":"nog","fr":"encore"},
+        {"w":"boodschappen","l":"boodschap","fr":"courses"},
+        {"w":"doen","l":"doen","fr":"faire"}
+      ],
+      "chunks": [
+        {"from":3,"to":5,"fr":"faire les courses"}
+      ]
+    },
+    {
+      "id": "winkel-002",
+      "nl": "Waar vind ik de melk?",
+      "fr": "Où est-ce que je trouve le lait ?",
+      "words": [
+        {"w":"Waar","l":"waar","fr":"où"},
+        {"w":"vind","l":"vinden","fr":"trouve"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"de","l":"de","fr":"le"},
+        {"w":"melk","l":"melk","fr":"lait"}
+      ]
+    },
+    {
+      "id": "winkel-003",
+      "nl": "Een kilo appels, alstublieft.",
+      "fr": "Un kilo de pommes, s'il vous plaît.",
+      "words": [
+        {"w":"Een","l":"een","fr":"un"},
+        {"w":"kilo","l":"kilo","fr":"kilo"},
+        {"w":"appels","l":"appel","fr":"pommes"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ]
+    },
+    {
+      "id": "winkel-004",
+      "nl": "Honderd gram hesp, alstublieft.",
+      "fr": "Cent grammes de jambon, s'il vous plaît.",
+      "note": "« Hesp » = jambon en Belgique (aux Pays-Bas : « ham »).",
+      "words": [
+        {"w":"Honderd","l":"honderd","fr":"cent"},
+        {"w":"gram","l":"gram","fr":"grammes"},
+        {"w":"hesp","l":"hesp","fr":"jambon"},
+        {"w":"alstublieft","l":"alstublieft","fr":"s'il vous plaît"}
+      ]
+    },
+    {
+      "id": "winkel-005",
+      "nl": "Mag het iets meer zijn?",
+      "fr": "Ça peut être un peu plus ?",
+      "note": "La question classique du boucher ou du fromager.",
+      "words": [
+        {"w":"Mag","l":"mogen","fr":"peut"},
+        {"w":"het","l":"het","fr":"ça"},
+        {"w":"iets","l":"iets","fr":"un peu"},
+        {"w":"meer","l":"meer","fr":"plus"},
+        {"w":"zijn","l":"zijn","fr":"être"}
+      ],
+      "chunks": [
+        {"from":2,"to":4,"fr":"un peu plus"}
+      ]
+    },
+    {
+      "id": "winkel-006",
+      "nl": "Hebt u een zakje?",
+      "fr": "Vous avez un sachet ?",
+      "words": [
+        {"w":"Hebt","l":"hebben","fr":"avez"},
+        {"w":"u","l":"u","fr":"vous"},
+        {"w":"een","l":"een","fr":"un"},
+        {"w":"zakje","l":"zakje","fr":"sachet"}
+      ]
+    },
+    {
+      "id": "winkel-007",
+      "nl": "Is de winkel open op zondag?",
+      "fr": "Le magasin est ouvert le dimanche ?",
+      "words": [
+        {"w":"Is","l":"zijn","fr":"est"},
+        {"w":"de","l":"de","fr":"le"},
+        {"w":"winkel","l":"winkel","fr":"magasin"},
+        {"w":"open","l":"open","fr":"ouvert"},
+        {"w":"op","l":"op","fr":"le"},
+        {"w":"zondag","l":"zondag","fr":"dimanche"}
+      ]
+    },
+    {
+      "id": "winkel-008",
+      "nl": "Het is te duur voor mij.",
+      "fr": "C'est trop cher pour moi.",
+      "words": [
+        {"w":"Het","l":"het","fr":"ce"},
+        {"w":"is","l":"zijn","fr":"est"},
+        {"w":"te","l":"te","fr":"trop"},
+        {"w":"duur","l":"duur","fr":"cher"},
+        {"w":"voor","l":"voor","fr":"pour"},
+        {"w":"mij","l":"mij","fr":"moi"}
+      ]
+    },
+    {
+      "id": "winkel-009",
+      "nl": "Kan ik met de kaart betalen?",
+      "fr": "Je peux payer par carte ?",
+      "words": [
+        {"w":"Kan","l":"kunnen","fr":"peux"},
+        {"w":"ik","l":"ik","fr":"je"},
+        {"w":"met","l":"met","fr":"avec"},
+        {"w":"de","l":"de","fr":"la"},
+        {"w":"kaart","l":"kaart","fr":"carte"},
+        {"w":"betalen","l":"betalen","fr":"payer"}
+      ],
+      "chunks": [
+        {"from":2,"to":5,"fr":"par carte"}
+      ]
+    },
+    {
+      "id": "winkel-010",
+      "nl": "Wilt u het kasticket?",
+      "fr": "Vous voulez le ticket de caisse ?",
+      "note": "« Kasticket » est un mot belge (aux Pays-Bas : « bonnetje »).",
+      "words": [
+        {"w":"Wilt","l":"willen","fr":"voulez"},
+        {"w":"u","l":"u","fr":"vous"},
+        {"w":"het","l":"het","fr":"le"},
+        {"w":"kasticket","l":"kasticket","fr":"ticket de caisse"}
+      ]
+    }
+  ]
+}
